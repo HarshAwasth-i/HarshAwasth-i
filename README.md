@@ -101,7 +101,7 @@ Full-stack recruitment platform enabling job seekers to browse job listings, vie
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats-coral-seven.vercel.app/?user=HarshAwasth-i&theme=tokyonight&hide_border=true" width="60%" />
+<img src="https://github-readme-streak-stats-coral-seven.vercel.app/?user=HarshAwasth-i&theme=tokyonight&hide_border=true&v=2" width="60%" />
 
 </div>
 
