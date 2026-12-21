@@ -40,7 +40,7 @@ Goals_2026:
 ### 🛠️ Tech Stack
 
 <div align="center">
-
+ 
 ![C++](https://img.shields.io/badge/-C++-414868?style=flat-square&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-414868?style=flat-square&logo=javascript&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-414868?style=flat-square&logo=typescript&logoColor=white)
